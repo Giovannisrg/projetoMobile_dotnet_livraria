@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "l5/s+G5XQWs=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\giova\\Downloads\\ProjetoMobileNovoSolucao\\ProjetoMobileNovo\\ProjetoMobileNovo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\giova\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1012",
+      "level": "Error",
+      "message": "A versão da plataforma não está presente para uma ou mais estruturas de destino, embora elas tenham uma plataforma especificada: net8.0-android, net8.0-ios, net8.0-maccatalyst",
+      "projectPath": "C:\\Users\\giova\\Downloads\\ProjetoMobileNovoSolucao\\ProjetoMobileNovo\\ProjetoMobileNovo.csproj",
+      "filePath": "C:\\Users\\giova\\Downloads\\ProjetoMobileNovoSolucao\\ProjetoMobileNovo\\ProjetoMobileNovo.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1015",
+      "level": "Error",
+      "message": "Os seguintes itens PackageReference não\u00A0têm uma versão especificada: Microsoft.Maui.Controls, Microsoft.Maui.Controls.Compatibility",
+      "projectPath": "C:\\Users\\giova\\Downloads\\ProjetoMobileNovoSolucao\\ProjetoMobileNovo\\ProjetoMobileNovo.csproj",
+      "filePath": "C:\\Users\\giova\\Downloads\\ProjetoMobileNovoSolucao\\ProjetoMobileNovo\\ProjetoMobileNovo.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProjetoMobileNovo.TelaCadastrarUsuarios"
+             Title=""
+             Background="White">
+
+    <ScrollView>
+    <VerticalStackLayout Padding="30" Spacing="25">
+        <Label 
+            Text="CPF:"
+            TextColor="Black" />
+
+        <Entry
+            x:Name="etrCpf"
+            Placeholder="Insira seu CPF:"
+            TextColor="Black"
+            Keyboard="Numeric"/>
+
+        <Label 
+            Text="Nome:"
+            TextColor="Black" />
+
+        <Entry
+            x:Name="etrNome"
+            Placeholder="Insira seu Nome:"
+            TextColor="Black"/>
+
+        <Label 
+            Text="Data de Nascimento:"
+            TextColor="Black" />
+
+        <Entry
+            x:Name="etrDataNascimento"
+            Placeholder="Insira sua Data de Nascimento:"
+            TextColor="Black"/>
+
+        <Label 
+            Text="E-mail:"
+            TextColor="Black" />
+
+        <Entry
+            x:Name="etrEmail"
+            Placeholder="Insira seu E-mail:"
+            TextColor="Black"/>
+
+        <Label 
+            Text="Número de Telefone:"
+            TextColor="Black" />
+
+        <Entry
+            x:Name="etrTelefone"
+            Placeholder="Insira seu Número de Telefone:"
+            TextColor="Black"
+            Keyboard="Numeric"/>
+
+        <Button
+            x:Name="btnCadastrar"
+            Text="Cadastrar"
+            TextColor="Black"
+            BackgroundColor="LightGreen"
+            BorderColor="Black"
+            BorderWidth="1"/>
+
+        <Button
+            x:Name="btnVoltar"
+            Text="Voltar"
+            TextColor="Black"
+            BackgroundColor="Transparent"
+            BorderColor="Black"
+            BorderWidth="1"
+            Clicked="OnVoltar"/>
+
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

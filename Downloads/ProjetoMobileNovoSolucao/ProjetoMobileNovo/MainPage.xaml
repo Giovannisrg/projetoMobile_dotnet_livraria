@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProjetoMobileNovo.MainPage"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="25">
+
+            <Label
+                Text="Sistema Editoras"
+                FontSize="Title"
+                TextColor="Black"
+                HorizontalOptions="Center"
+                FontAttributes="Bold"/>
+
+            <Image
+                Source="icone.png"
+                HeightRequest="185"
+                WidthRequest="150"
+                Aspect="AspectFit"/>
+
+            <Button
+                x:Name="btnAcessar"
+                Text="Acessar"
+                TextColor="Black"
+                HorizontalOptions="Center"
+                WidthRequest="170"
+                BackgroundColor="LightSteelBlue"
+                BorderColor="Gray"
+                BorderWidth="1"
+                Clicked="OnAcessar"
+                FontSize="17"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

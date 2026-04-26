@@ -1,0 +1,125 @@
+is_global = true
+build_property.TargetFramework = net8.0-windows10.0.19041.0
+build_property.TargetPlatformMinVersion = 10.0.17763.0
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 9A19103F-16F7-4668-BE54-9A1E7A4F7556
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ProjetoMobileNovo
+build_property.ProjectDir = C:\Users\giova\source\repos\ProjetoMobileNovoSolucao\ProjetoMobileNovo\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTAotOptimizerEnabled = true
+build_property.CsWinRTAotExportsEnabled = 
+build_property.CsWinRTRcwFactoryFallbackGeneratorForceOptIn = 
+build_property.CsWinRTRcwFactoryFallbackGeneratorForceOptOut = 
+build_property.CsWinRTCcwLookupTableGeneratorEnabled = true
+build_property.CsWinRTMergeReferencedActivationFactories = 
+build_property.CsWinRTAotWarningLevel = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/TelaAdicionarAutores.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.TelaAdicionarAutores.xaml
+build_metadata.AdditionalFiles.TargetPath = TelaAdicionarAutores.xaml
+build_metadata.AdditionalFiles.RelativePath = TelaAdicionarAutores.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/TelaAdicionarEditoras.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.TelaAdicionarEditoras.xaml
+build_metadata.AdditionalFiles.TargetPath = TelaAdicionarEditoras.xaml
+build_metadata.AdditionalFiles.RelativePath = TelaAdicionarEditoras.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/TelaAdicionarLivros.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.TelaAdicionarLivros.xaml
+build_metadata.AdditionalFiles.TargetPath = TelaAdicionarLivros.xaml
+build_metadata.AdditionalFiles.RelativePath = TelaAdicionarLivros.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/TelaAutores.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.TelaAutores.xaml
+build_metadata.AdditionalFiles.TargetPath = TelaAutores.xaml
+build_metadata.AdditionalFiles.RelativePath = TelaAutores.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/TelaCadastrarUsuarios.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.TelaCadastrarUsuarios.xaml
+build_metadata.AdditionalFiles.TargetPath = TelaCadastrarUsuarios.xaml
+build_metadata.AdditionalFiles.RelativePath = TelaCadastrarUsuarios.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/TelaEditoras.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.TelaEditoras.xaml
+build_metadata.AdditionalFiles.TargetPath = TelaEditoras.xaml
+build_metadata.AdditionalFiles.RelativePath = TelaEditoras.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/TelaLivros.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.TelaLivros.xaml
+build_metadata.AdditionalFiles.TargetPath = TelaLivros.xaml
+build_metadata.AdditionalFiles.RelativePath = TelaLivros.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/TelaMenu.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.TelaMenu.xaml
+build_metadata.AdditionalFiles.TargetPath = TelaMenu.xaml
+build_metadata.AdditionalFiles.RelativePath = TelaMenu.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/TelaSobre.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.TelaSobre.xaml
+build_metadata.AdditionalFiles.TargetPath = TelaSobre.xaml
+build_metadata.AdditionalFiles.RelativePath = TelaSobre.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/Views/TelaEditarAutores.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.Views.TelaEditarAutores.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\TelaEditarAutores.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\TelaEditarAutores.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/Views/TelaEditarEditoras.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.Views.TelaEditarEditoras.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\TelaEditarEditoras.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\TelaEditarEditoras.xaml
+
+[C:/Users/giova/source/repos/ProjetoMobileNovoSolucao/ProjetoMobileNovo/Views/TelaEditarLivros.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ProjetoMobileNovo.Views.TelaEditarLivros.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\TelaEditarLivros.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\TelaEditarLivros.xaml

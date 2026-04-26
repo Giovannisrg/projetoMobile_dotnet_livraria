@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="ProjetoMobileNovo.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:ProjetoMobileNovo"
+    Shell.FlyoutBehavior="Flyout"
+    Title="ProjetoMobileNovo"
+    BackgroundColor="White"
+    FlyoutBackgroundColor="SlateGray"
+    Shell.TabBarIsVisible="True"
+    Shell.TabBarBackgroundColor="White"
+    Shell.TabBarTitleColor="Black"
+    Shell.TabBarUnselectedColor="DarkGray"
+    Shell.TabBarForegroundColor="Black">
+
+    <ShellContent 
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage"
+            FlyoutItemIsVisible="False"/>
+    
+    <FlyoutItem FlyoutDisplayOptions="AsMultipleItems">
+
+        <ShellContent
+            Title="Menu"
+            ContentTemplate="{DataTemplate local:TelaMenu}"
+            Route="Menu"
+            Icon="menubutton.png"
+            FlyoutIcon="menubutton.png"/>
+
+        <ShellContent
+            Title="Editoras"
+            ContentTemplate="{DataTemplate local:TelaEditoras}"
+            Route="Editoras"
+            Icon="editoraslogo.png"
+            FlyoutIcon="editoraslogo.png"/>
+
+        <ShellContent
+            Title="Autores"
+            ContentTemplate="{DataTemplate local:TelaAutores}"
+            Route="Autores" 
+            Icon="autoreslogo.png"
+            FlyoutIcon="autoreslogo.png"/>
+
+        <ShellContent
+            Title="Livros"
+            ContentTemplate="{DataTemplate local:TelaLivros}"
+            Route="Livros" 
+            Icon="livroslogo.png"
+            FlyoutIcon="livroslogo.png"/>
+
+        <ShellContent
+            Title="Sobre"
+            ContentTemplate="{DataTemplate local:TelaSobre}"
+            Route="Sobre"
+            Icon="sobre.png"
+            FlyoutIcon="sobre.png"/>
+
+        <ShellContent
+            Title="Cadastro de Usuários"
+            ContentTemplate="{DataTemplate local:TelaCadastrarUsuarios}"
+            Route="Cadastro de Usuários"
+            Icon="cadastro.png"
+            FlyoutIcon="cadastro.png"
+            FlyoutItemIsVisible="False"/>
+
+    </FlyoutItem>
+    <Shell.FlyoutHeader>
+        <VerticalStackLayout Padding="15">
+
+            <Image 
+                Source="icone.png"
+                WidthRequest="150"/>
+            <Label
+               Text="Sistema Editoras"
+               FontSize="24"
+               TextColor="Black"
+               HorizontalOptions="Center"
+               FontAttributes="Bold"/>
+        </VerticalStackLayout>
+    </Shell.FlyoutHeader>
+    
+    <Shell.FlyoutFooter>
+        <HorizontalStackLayout HorizontalOptions="Center">
+            <Image
+                Source="copyright.png"
+                WidthRequest="20"
+                HorizontalOptions="Center"/>
+            <Label 
+                Text="Copyrights Giovanni, S."
+                HorizontalOptions="Center"
+                TextColor="White"
+                Padding="5"/>
+        </HorizontalStackLayout>
+    </Shell.FlyoutFooter>
+    
+
+</Shell>

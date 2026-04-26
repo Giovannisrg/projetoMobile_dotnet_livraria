@@ -1,0 +1,112 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProjetoMobileNovo.TelaAdicionarLivros"
+             Title=""
+             BackgroundColor="White">
+
+    <Grid RowDefinitions="*,Auto" Padding="30">
+
+        <ScrollView Grid.Row="0">
+            <VerticalStackLayout Spacing="20">
+                <Label 
+                   Text="Adicionar Item"
+                   FontSize="Title"
+                   TextColor="Black"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+                <Label Text="Nome" TextColor="Black"/>
+
+                <Border Stroke="Black" StrokeThickness="2" Padding="5" WidthRequest="320" HeightRequest="50" BackgroundColor="White" HorizontalOptions="Center">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="25"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="etrAdicionarNomeLivros"
+                           Placeholder="Insira o nome do livro:"
+                           PlaceholderColor="LightGray"
+                           TextColor="Black"/>
+                </Border>
+
+                <Label Text="Ano de Publicação" TextColor="Black"/>
+
+                <Border Stroke="Black" StrokeThickness="2" Padding="5" WidthRequest="320" HeightRequest="50" BackgroundColor="White" HorizontalOptions="Center">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="25"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="etrAdicionarAnoLivros"
+                           Placeholder="Insira o ano de publicação do livro:"
+                           PlaceholderColor="LightGray"
+                           TextColor="Black"/>
+                </Border>
+
+                <Label Text="Is Bn" TextColor="Black"/>
+
+                <Border Stroke="Black" StrokeThickness="2" Padding="5" WidthRequest="320" HeightRequest="50" BackgroundColor="White" HorizontalOptions="Center">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="25"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="etrAdicionarIsBnLivros"
+                           Placeholder="Insira se o livro is bn:"
+                           PlaceholderColor="LightGray"
+                           TextColor="Black"/>
+                    
+                </Border>
+
+                <Label Text="Observacoes" TextColor="Black"/>
+
+                <Border Stroke="Black" StrokeThickness="2" Padding="5" WidthRequest="320" HeightRequest="50" BackgroundColor="White" HorizontalOptions="Center">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="25"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="etrAdicionarObservacoesLivros"
+                           Placeholder="Insira as observações:"
+                           PlaceholderColor="LightGray"
+                           TextColor="Black"/>
+                </Border>
+
+                <Label Text="Editora" TextColor="Black"/>
+
+                <Border Stroke="Black" StrokeThickness="2" Padding="5" WidthRequest="320" HeightRequest="50" BackgroundColor="White" HorizontalOptions="Center">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="25"/>
+                    </Border.StrokeShape>
+                    <Picker x:Name="picAdicionarEditora"
+                            ItemDisplayBinding="{Binding Nome}"
+                            TextColor="Black"/>
+                </Border>
+
+                <Label Text="Autor" TextColor="Black"/>
+
+                <Border Stroke="Black" StrokeThickness="2" Padding="5" WidthRequest="320" HeightRequest="50" BackgroundColor="White" HorizontalOptions="Center">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="25"/>
+                    </Border.StrokeShape>
+                    <Picker x:Name="picAdicionarAutor"
+                            ItemDisplayBinding="{Binding Nome}"
+                            TextColor="Black"/>
+                </Border>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <VerticalStackLayout Grid.Row="1" Spacing="10" HorizontalOptions="Center" Margin="0,20">
+            <Button
+                x:Name="btnLimparDadosLivros"
+                Text="Limpar"
+                BackgroundColor="DarkRed"
+                TextColor="White"
+                Clicked="OnLimparDadosLivros"
+                HeightRequest="50"
+                WidthRequest="300"/>
+
+            <Button
+                x:Name="btnSalvarDadosLivros"
+                Text="Salvar"
+                BackgroundColor="DarkGreen"
+                TextColor="White"
+                HeightRequest="50"
+                WidthRequest="300"
+                Clicked="OnSalvarDadosLivros"/>
+        </VerticalStackLayout>
+
+    </Grid>
+</ContentPage>

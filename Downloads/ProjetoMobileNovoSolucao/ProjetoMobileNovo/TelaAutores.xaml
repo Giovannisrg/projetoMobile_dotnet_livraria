@@ -1,0 +1,136 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProjetoMobileNovo.TelaAutores"
+             BackgroundColor="White"
+             Title="">
+
+    <Grid>
+        <ScrollView>
+            <VerticalStackLayout Padding="30" Spacing="25">
+
+                <Label 
+                   x:Name="lblTituloPaginaAutores"
+                   Text="Autores"
+                   TextColor="Black"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+                <Border 
+                    Stroke="Black" 
+                    StrokeThickness="2"
+                    Padding="0"
+                    WidthRequest="300"
+                    HeightRequest="50"
+                    BackgroundColor="White"
+                    HorizontalOptions="Center">
+
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="25"/>
+                    </Border.StrokeShape>
+
+                    <Grid ColumnDefinitions="Auto, *">
+                        <Image
+                            Source="lupa.png"
+                            WidthRequest="25"
+                            HeightRequest="25"
+                            Grid.Column="0"
+                            VerticalOptions="Center"
+                            Margin="10"/>
+
+                        <SearchBar 
+                            x:Name="srcAutores"
+                            Placeholder="Pesquisar..."
+                            Grid.Column="1"
+                            FontSize="16"
+                            BackgroundColor="Transparent"
+                            TextColor="Black"
+                            PlaceholderColor="DarkGray"
+                            TextChanged="srcAutores_TextChanged"/>
+                    </Grid>
+                </Border>
+
+                <Frame CornerRadius="20"
+                       Padding="5"
+                       HasShadow="True"
+                       BackgroundColor="White"
+                       HeightRequest="350"
+                       BorderColor="Black">
+                    <VerticalStackLayout Spacing="5" Padding="2">
+                        <ListView x:Name="lstAutores" HeightRequest="350">
+                            <ListView.Header>
+                                <Grid Padding="3" ColumnSpacing="10">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="0.5*"/>
+                                        <ColumnDefinition Width="1*"/>
+                                        <ColumnDefinition Width="2*"/>
+                                        <ColumnDefinition Width="2*"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Label Grid.Column="0" Text="ID" TextColor="Black" HorizontalOptions="Center" FontAttributes="Bold"/>
+                                    <Label Grid.Column="1" Text="Nome" TextColor="Black" HorizontalOptions="Center" FontAttributes="Bold"/>
+                                    <Label Grid.Column="2" Text="Pseudônimo" TextColor="Black" HorizontalOptions="Center" FontAttributes="Bold"/>
+                                    <Label Grid.Column="3" Text="Observações" TextColor="Black" HorizontalOptions="Center" FontAttributes="Bold"/>
+                                </Grid>
+                            </ListView.Header>
+
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <ViewCell>
+                                        <ViewCell.ContextActions>
+                                            <MenuItem x:Name="MenuItemAutorRemover" Text="Remover"
+                                          CommandParameter="{Binding .}"
+                                          Clicked="MenuRemoverAutor_Clicked"/>
+                                            <MenuItem x:Name="MenuItemAutorEditar" Text="Editar"
+                                          CommandParameter="{Binding .}"
+                                          Clicked="MenuEditarAutor_Clicked"/>
+                                        </ViewCell.ContextActions>
+
+                                        <Border StrokeThickness="1"
+                                                Stroke="Black"
+                                                BackgroundColor="Transparent"
+                                                HeightRequest="45"
+                                                Margin="5">
+
+                                            <Grid Padding="3" ColumnSpacing="3">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="0.5*"/>
+                                                    <ColumnDefinition Width="1*"/>
+                                                    <ColumnDefinition Width="2*"/>
+                                                    <ColumnDefinition Width="2*"/>
+                                                </Grid.ColumnDefinitions>
+
+                                                <Label Grid.Column="0" Text="{Binding Id}" HorizontalOptions="Center" TextColor="Black"/>
+                                                <Label Grid.Column="1" Text="{Binding Nome}" HorizontalOptions="Center" TextColor="Black"/>
+                                                <Label Grid.Column="2" Text="{Binding Pseudonimo}" HorizontalOptions="Center" TextColor="Black"/>
+                                                <Label Grid.Column="3" Text="{Binding Observacoes}" HorizontalOptions="Center" TextColor="Black"/>
+                                            </Grid>
+                                        </Border>
+                                    </ViewCell>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                    </VerticalStackLayout>
+                </Frame>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Label
+            Text="                                  Adicionar"
+            TextColor="Black"
+            VerticalOptions="End"
+            HorizontalOptions="Center"
+            Padding="40"/>
+
+        <ImageButton 
+            Source="botaoadicionar.png"
+            WidthRequest="60"
+            HeightRequest="60"
+            BackgroundColor="Transparent"
+            Clicked="OnBotaoAdicionarAutores"
+            HorizontalOptions="End"
+            VerticalOptions="End"
+            Margin="20"/>
+
+    </Grid>
+</ContentPage>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProjetoMobileNovo.TelaSobre"
+             Title=""
+             BackgroundColor="White">
+<Grid>
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="30">
+            <Label 
+                Text="Sobre"
+                TextColor="Black"
+                HorizontalOptions="Center"
+                FontSize="Title"
+                FontAttributes="Bold"/>
+
+            <Border WidthRequest="150" HeightRequest="150" StrokeThickness="2"  >
+                <Image
+                Source="foto.jpg"
+                HeightRequest="150"
+                WidthRequest="150"
+                Aspect="AspectFit"/>
+            </Border>
+
+            <Label
+                Text="Meu nome é Giovanni Santiago, sou estudante de Ciências da Computação na Faculdade Unianchieta!"
+                TextColor="Black"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"/>
+
+            <Label
+                Text="O objetivo desse projeto é demonstrar as funcionalidades do .NET MAUI, através de um aplicativo de Sistema de Editoras!"
+                TextColor="Black"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"/>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+    
+        <HorizontalStackLayout Spacing="20" Padding="30" HorizontalOptions="Center" VerticalOptions="End">
+            <Image
+                Source="copyright2.png"
+                HeightRequest="20"
+                WidthRequest="20"/>
+            <Label
+                Text="Copyrights Giovanni, S."
+                TextColor="Black"
+                HorizontalOptions="Center"/>
+        </HorizontalStackLayout>
+        </Grid>
+</ContentPage>
